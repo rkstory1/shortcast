@@ -116,7 +116,7 @@ export const Table1: React.FC<{ t: number }> = ({ t }) => {
 // 08 "So every day, the sailors watched the officers eat it."
 export const Watching: React.FC<{ t: number }> = ({ t }) => {
   const s = ps(8), wa = cue(8, 'watched');
-  const peek = (k: number) => kf(t, [[s, 0], [wa - 0.2 + k * 0.15, 1]], 0.35);
+  const peek = (k: number) => kf(t, [[s, 0.8], [wa - 0.2 + k * 0.15, 1]], 0.35);
   return <W t={t} mood={MOODS.inside} keys={[key(s, shot([5.3, 1.5, 0.9], 3.8, -90, 2)), key(s + 2.2, shot([5.3, 1.6, 0.9], 3.0, -84, 2))]} glide={2} post={{ aperture: 0.03 }}>
     <CabinRoom />
     <Lantern at={[0, 2.6, 0.2]} />

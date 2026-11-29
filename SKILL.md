@@ -90,7 +90,7 @@ Say the cost first: `./py tts.py --estimate` (about 1 ElevenLabs credit per char
 - **B. Own audio.** One file per part in voice/orig/, or one file of the whole script: `./py split-voice.py voice/full.mp3`.
 Then:
 ```
-bash pace.sh                 # pauses cut, Shorts pace; prints words a minute per part
+bash pace.sh                 # pauses cut, 1.1x (the Shorts pace, ~200 wpm); prints words a minute per part
 cp voice/[0-9]*.mp3 voice/raw/ && ./py transcribe.py voice/raw/[0-9]*.mp3 && ./py align.py && ./py timeline.py
 cp voice/[0-9]*.mp3 remotion/public/voice/ && echo '{"voice": true, "mix": false}' > remotion/src/audio.json
 ```
