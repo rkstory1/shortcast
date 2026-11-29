@@ -34,7 +34,7 @@ git clone https://github.com/rkstory1/shortcast.git ~/.claude/skills/shortcast
 bash ~/.claude/skills/shortcast/scripts/setup.sh install
 bash ~/.claude/skills/shortcast/scripts/setup.sh demo      # the demo short as stills, proves it works
 ```
-Then tell Claude: **"Make a shortcast short about <your story>."**
+Then tell Claude: **"Make a shortcast short about the Great Molasses Flood"** (any story you like), or just **"Make a shortcast short. Find me a story."**
 
 Something not working? `bash ~/.claude/skills/shortcast/scripts/setup.sh doctor` checks every tool and test-renders
 one 3D frame.
