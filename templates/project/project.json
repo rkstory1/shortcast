@@ -1,0 +1,12 @@
+{
+ "slug": "000-demo",
+ "title": "The Cabbage Trick",
+ "format": "short",
+ "voice": { "provider": "elevenlabs", "voice_id": "", "voice_b": "", "model": "eleven_v3" },
+ "wpm": 205,
+ "gap": 0.12,
+ "tail": 0.8,
+ "breaths": { "1": 0.35, "5": 0.3, "9": 0.3 },
+ "music": [],
+ "sfx": []
+}
